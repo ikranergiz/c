@@ -17,7 +17,7 @@ int main(){
 
     *foo() = 999; // operatörler aynı ifade içinde kullanılır
 
-    foo()[2]++; // () func call (1), [] subscript (1), ++ prefix increment (2)
+    bar()[2]++; // () func call (1), [] subscript (1), ++ prefix increment (2)
     // 1. sev soldan sağa
     
 }
